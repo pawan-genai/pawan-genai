@@ -67,7 +67,7 @@
 
 <td width="35%" align="center" valign="center">
 
-<img src="[YOUR_PROFILE_IMAGE_OR_GIF_URL]" width="100%" alt="About Me Illustration">
+<img src="[WhatsApp Image 2026-12-11 at 2.05.38 PM.jpeg]" width="100%" alt="About Me Illustration">
 
 </td>
 </tr>
