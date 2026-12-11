@@ -1,3 +1,10 @@
+<div align="center">
+  <img src="./ec8603f6-bce3-451d-bb10-4310ab21bdca.png"
+       width="100%"
+       alt="Pawan GenAI Profile Banner">
+</div>
+
+
 <!-- 🌸 PREMIUM GITHUB PROFILE README -->
 
 <div align="center">
@@ -13,7 +20,7 @@
 
   <h1>Hey there, I'm [PAWAN S] 👋</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=[YOUR_ROLE];[YOUR_TECHNICAL_INTERESTS];Building+Intelligent+Solutions;Always+Learning+%26+Growing" alt="Typing SVG">
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Aspiring+Generative+AI+Engineer;AI%2FML+Engineer;Python+Developer;Exploring+LLMs+%26+RAG;Building+Intelligent+AI+Solutions" />
 
   <br>
 
